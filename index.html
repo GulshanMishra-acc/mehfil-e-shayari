@@ -22,6 +22,16 @@
   />
 
   <link rel="stylesheet" href="css/style.css" />
+  <!-- index.html, about.html, resources.html: teeno ke <head> ke andar paste karo -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0B2E63">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => navigator.serviceWorker.register('sw.js'));
+  }
+</script>
+
 </head>
 <body>
   <a class="skip-link" href="#shayari">Skip to shayari</a>
